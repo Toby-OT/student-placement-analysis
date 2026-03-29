@@ -2,6 +2,9 @@
 Data cleaning, transformation, and interactive dashboard project analyzing student placement data using Excel and Power Query.
 # Student Placement Analysis (Excel Project)
 
+## 📊 Dashboard Preview
+![Dashboard](dashboard.png)
+
 ## 📊 Overview
 
 This project focuses on cleaning, transforming, and analyzing a messy student placement dataset using Microsoft Excel and Power Query. The goal was to derive meaningful insights and present them through an interactive dashboard.
@@ -66,8 +69,7 @@ This project demonstrates practical skills in:
 
 ## 📁 Project Files
 
-* `Raw_Data.xlsx` → Original dataset
-* `Cleaned_Data.xlsx` → Processed dataset using Power Query
+* `Student_Placement_Dataset.xlsx` → Original dataset and processed dataset using Power Query
 * `Student_Placement_Dashboard.xlsx` → Final dashboard
 
 ---
